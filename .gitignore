@@ -1,5 +1,6 @@
-
-# Playwright
-
-/test-results/
-
+node_modules/
+allure-report/
+allure-results/
+blob-report/
+playwright-report/
+test-results/
